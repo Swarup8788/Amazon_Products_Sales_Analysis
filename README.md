@@ -97,14 +97,7 @@ TOTALYTD([Total Sales], 'Calendar'[Date])
 3. Update the data source path to `Amazon_Combined_Data.xlsx` if needed
 4. Click **Refresh** and use the slicers to explore
 
----
 
-## 📁 Repository Structure
-
-├── Amazon_Combined_Data.xlsx
-├── Amazon_Sales_Dashboard.pbix
-├── dashboard_screenshot.png
-└── README.md
 
 
 ---
