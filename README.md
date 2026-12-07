@@ -100,7 +100,6 @@ TOTALYTD([Total Sales], 'Calendar'[Date])
 
 
 
----
 
 ## 👤 Author
-**Swarup Bhosale**
+Swarup Bhosale
